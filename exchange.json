@@ -1,0 +1,29 @@
+{
+  "main": "american-flights-api.raml",
+  "name": "American Flights API",
+  "classifier": "raml",
+  "organizationId": "032f8442-d176-4e52-ab7a-817e807f5482",
+  "descriptorVersion": "1.0.0",
+  "tags": [],
+  "dependencies": [
+    {
+      "scope": "design",
+      "classifier": "raml-fragment",
+      "packaging": "zip",
+      "groupId": "68ef9520-24e9-4cf2-b2f5-620025690913",
+      "assetId": "training-american-flight-data-type",
+      "version": "1.0.1"
+    },
+    {
+      "groupId": "68ef9520-24e9-4cf2-b2f5-620025690913",
+      "assetId": "training-american-flights-example",
+      "version": "1.0.1",
+      "scope": "design",
+      "classifier": "raml-fragment",
+      "packaging": "zip"
+    }
+  ],
+  "groupId": "032f8442-d176-4e52-ab7a-817e807f5482",
+  "assetId": "american-flights-api",
+  "version": "1.0.0"
+}
